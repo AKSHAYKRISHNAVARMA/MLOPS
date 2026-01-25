@@ -12,4 +12,4 @@ def home():
 def akshay():
     return "<html><body><h1>Hello, Akshay!</h1></body></html>"
 if __name__ == "__main__":
-    app.run(debug=True)  # Runs the application on the local development server, if debug = false you need to restart again and again to see changes
+    app.run(debug=True)  # Runs the application on the local development server, if debug = false you need to restart again and again to see changes`
